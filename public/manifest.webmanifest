@@ -1,0 +1,9 @@
+{
+  "name": "MedicineKhoj",
+  "short_name": "MedicineKhoj",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3fbf7",
+  "theme_color": "#0b5d45",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

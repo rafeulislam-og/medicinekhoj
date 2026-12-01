@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /app/script
+Disallow: /app/reminders
+Disallow: /app/expiry
+Disallow: /app/pharmacy
+Disallow: /app/admin
+Sitemap: /sitemap.xml

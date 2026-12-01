@@ -1,0 +1,17 @@
+project_id = "medicinekhoj"
+
+[api]
+enabled = true
+schemas = ["public", "storage"]
+max_rows = 1000
+
+[auth]
+enabled = true
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[functions.medilens-ocr]
+verify_jwt = false
